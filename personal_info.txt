@@ -1,2 +1,4 @@
 Name: Anagh Nathwani
 Favorite Subject: Computer Science
+Learning Git is fun!
+Learning Git is fun!
